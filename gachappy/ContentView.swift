@@ -10,7 +10,7 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image("QR")
+            Image("home")
                 .resizable()
                 .frame(width: 200, height: 200)
             Text("Hello, world!")
