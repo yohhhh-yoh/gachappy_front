@@ -1,5 +1,5 @@
 //
-//  ReleaseTodayView.swift
+//  AllReleaseScheduleView.swift
 //  gachappy
 //
 //  Created by 陽 •̀ω•́ on 2025/11/04.
@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct ReleaseTodayView: View {
+struct AllReleaseScheduleView: View {
     var body: some View {
         VStack {
             Text("Hello, world!")
@@ -18,7 +18,7 @@ struct ReleaseTodayView: View {
 }
 
 #Preview {
-    ReleaseTodayView()
+    AllReleaseScheduleView()
 }
 
 
