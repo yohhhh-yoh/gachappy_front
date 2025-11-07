@@ -18,7 +18,7 @@ struct headerView: View {
                 selectedTab = .home
             } label: {
                 Text("Gachappy")
-                    .font(.custom("FredokaOne-Regular", size: 30))
+                    .font(.custom("FredokaOne-Regular", size: 34))
                     .foregroundColor(.main)
                     .padding(.vertical, 8)
                     .padding(.horizontal, 12)
