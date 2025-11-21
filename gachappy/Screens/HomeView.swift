@@ -9,51 +9,56 @@ import SwiftUI
 
 struct HomeView: View {
     var body: some View {
-        ScrollView {  // 追加
-            
-            VStack(spacing: 12) {
-                HStack(alignment: .firstTextBaseline){
-                    Text("本日発売")
-                        .font(.custom("Kiwimaru-Regular", size: 20))
-                        .padding(.leading, 8)
-                        .padding(.top, 8)
-                    
-                    Spacer()
-                    
-                    NavigationLink { // ページに飛ばす
-                        ReleaseTodayView()
-                    } label: {
-                        Text("すべて見る＞")
-                            .font(.custom("Kiwimaru-Regular", size: 12))
-                            .foregroundColor(.lightText)
-                    }
-                    .padding(.trailing, 8)
-                }
+        NavigationStack {
+            ScrollView {
                 
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 8) {
-                        ForEach(0..<10) { index in
-                            // 画像の代わりに青色の四角
-                            Color.gray
-                                .cornerRadius(8)
-                                .frame(width: 160, height: 160)
-                                .cornerRadius(8)
+                VStack(spacing: 12) {
+                    HStack(alignment: .firstTextBaseline){
+                        Text("本日発売")
+                            .font(.custom("Kiwimaru-Regular", size: 20))
+                            .padding(.leading, 8)
+                            .padding(.top, 8)
+                        
+                        Spacer()
+                        
+                        
+                        NavigationLink { // ページに飛ばす
+                            ReleaseTodayView()
+                        } label: {
+                            Text("すべて見る＞")
+                                .font(.custom("Kiwimaru-Regular", size: 12))
+                                .foregroundColor(.lightText)
                         }
+                        .padding(.trailing, 8)
+                        
+                        
                     }
-                    .padding(.horizontal, 16)
+                    
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(0..<10) { index in
+                                // 画像の代わりに青色の四角
+                                Color.gray
+                                    .cornerRadius(8)
+                                    .frame(width: 160, height: 160)
+                                    .cornerRadius(8)
+                            }
+                        }
+                        .padding(.horizontal, 16)
+                    }
+                    .padding(.top, -8)
+                    
+                    HStack {
+                        Text("発売スケジュール")
+                            .font(.custom("Kiwimaru-Regular", size: 20))
+                            .padding(.leading, 8)
+                        Spacer()
+                    }
+                    
+                    ReleaseScheduleView()
+                        .padding(.top, -12)
+                    
                 }
-                .padding(.top, -8)
-                
-                HStack {
-                    Text("発売スケジュール")
-                        .font(.custom("Kiwimaru-Regular", size: 20))
-                        .padding(.leading, 8)
-                    Spacer()
-                }
-                
-                ReleaseScheduleView()
-                    .padding(.top, -12)
-                
             }
         }
     }
@@ -120,7 +125,6 @@ struct ReleaseScheduleView: View {
                     }
                     .padding(.leading, 8)
                 }
-                
                 
             }
         }
