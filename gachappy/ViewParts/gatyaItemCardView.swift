@@ -23,6 +23,7 @@ struct gatyaItemCardView: View {
             endPoint: .bottom
         )
     }
+
     let title: String
     let maker: String
     let price: String
