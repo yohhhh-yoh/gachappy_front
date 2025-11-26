@@ -12,10 +12,11 @@ struct ReleaseTodayView: View {
     
     var body: some View {
         VStack {
-            CardGridView()
+            ReleaseTodayCardGridView()
         }
         .navigationTitle("")
         .navigationBarBackButtonHidden(true)
+        .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .navigationBarLeading) {
                 Button(
@@ -36,15 +37,15 @@ struct ReleaseTodayView: View {
     }
 }
 
-let columns = [
+let releaseTodaycolumns = [
     GridItem(.flexible()),
     GridItem(.flexible())
 ]
 
-struct CardGridView: View {
+struct ReleaseTodayCardGridView: View {
     var body: some View {
         ScrollView {
-            LazyVGrid(columns: columns, spacing: 60) {
+            LazyVGrid(columns: releaseTodaycolumns, spacing: 60) {
                 ForEach(0..<10) { index in
                     gatyaItemCardView(
                         title: "和食これくしょん 日本の天ぷら 弐",
@@ -52,7 +53,7 @@ struct CardGridView: View {
                         price: "1200円",
                         imageName: "albumImage"
                     )
-                    .scaleEffect(1.2)
+                    .scaleEffect(1.1)
                 }
             }
             .padding(.horizontal, 20)
