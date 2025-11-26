@@ -9,12 +9,14 @@
 /* Begin PBXBuildFile section */
 		C5BF45072EAF38A600DCB26D /* KiwiMaru-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C5BF45052EAF38A600DCB26D /* KiwiMaru-Medium.ttf */; };
 		C5BF45082EAF38A600DCB26D /* KiwiMaru-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C5BF45062EAF38A600DCB26D /* KiwiMaru-Regular.ttf */; };
+		C5BF456F2EB0A22700DCB26D /* FredokaOne-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C5BF456E2EB0A22700DCB26D /* FredokaOne-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C53975552EA9F6F1003E7448 /* gachappy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = gachappy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C5BF45052EAF38A600DCB26D /* KiwiMaru-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "KiwiMaru-Medium.ttf"; sourceTree = "<group>"; };
 		C5BF45062EAF38A600DCB26D /* KiwiMaru-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "KiwiMaru-Regular.ttf"; sourceTree = "<group>"; };
+		C5BF456E2EB0A22700DCB26D /* FredokaOne-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "FredokaOne-Regular.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -53,6 +55,7 @@
 			isa = PBXGroup;
 			children = (
 				C5BF45052EAF38A600DCB26D /* KiwiMaru-Medium.ttf */,
+				C5BF456E2EB0A22700DCB26D /* FredokaOne-Regular.ttf */,
 				C5BF45062EAF38A600DCB26D /* KiwiMaru-Regular.ttf */,
 				C53975572EA9F6F1003E7448 /* gachappy */,
 				C53975562EA9F6F1003E7448 /* Products */,
@@ -133,6 +136,7 @@
 			files = (
 				C5BF45072EAF38A600DCB26D /* KiwiMaru-Medium.ttf in Resources */,
 				C5BF45082EAF38A600DCB26D /* KiwiMaru-Regular.ttf in Resources */,
+				C5BF456F2EB0A22700DCB26D /* FredokaOne-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -9,36 +9,48 @@ import SwiftUI
 
 // ヘッダーのUI設計
 struct headerView: View {
-    // 選択状態を保持する
-//    @Binding var selectedTab: TabItem
+    @Binding var selectedTab: TabItem
+    
     var body: some View {
         HStack(spacing: 0) {
+            // ホームボタン
             Button {
-                // homeに飛ばす
-//                selectedTab = .home
+                selectedTab = .home
             } label: {
-                Image("logo")
-                    .frame(width: 100, height: 42)
+                Text("Gachappy")
+                    .font(.custom("FredokaOne-Regular", size: 34))
+                    .foregroundColor(.main)
+                    .padding(.vertical, 8)
+                    .padding(.horizontal, 12)
             }
 
-
             Spacer()
+
+            // menu botton
             Button {
                 print("アイコンが押されたよ")
             } label: {
-                Image("icon")
-                    .frame(width: 38, height: 38)
+                Image("menu")
+                    .frame(width: 40, height: 40)
             }
         }
         .padding(.horizontal, 8)
         .frame(height: 60)
-        .background(Color("bgColor")
-            .shadow(color: .black.opacity(0.2), radius: 2, x: 0, y: 2)
+        .background(
+            Color("bgColor")
+                .shadow(color: .black.opacity(0.2), radius: 2, x: 0, y: 2)
+        )
+        // 下部だけに線を追加
+        .overlay(
+            Rectangle()
+                .frame(height: 1) // 線の太さ
+                .foregroundColor(Color("offColor").opacity(0.3)), // 線の色
+            alignment: .bottom
         )
     }
 }
 
-
 #Preview {
-    headerView()
+    @Previewable @State var selectedTab: TabItem = .home
+    headerView(selectedTab: $selectedTab)
 }
