@@ -15,6 +15,7 @@ struct FavoriteButton: View {
             withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) {
                 isFavorite.toggle()
             }
+            print("お気に入り♡")
         } label: {
             ZStack {
                 // 背景の丸

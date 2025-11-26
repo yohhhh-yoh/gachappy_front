@@ -23,6 +23,7 @@ struct gatyaItemCardView: View {
             endPoint: .bottom
         )
     }
+    
     let title: String
     let maker: String
     let price: String
@@ -39,8 +40,6 @@ struct gatyaItemCardView: View {
                     .frame(width: cardWidth, height: cardWidth)
                     .cornerRadius(cornerRadiusValue)
                 
-                Rectangle()
-                    .foregroundColor(Color("ImageShadowColor"))
             }
             .frame(width: cardWidth, height: cardWidth)
             
