@@ -8,6 +8,7 @@
 import SwiftUI
 import Foundation
 
+// メーカー
 struct Manufacturer: Identifiable, Codable {
     let id: Int64               // メーカーID
     let name: String            // メーカー名

@@ -8,6 +8,7 @@
 import SwiftUI
 import Foundation
 
+// ブランド
 struct Brand: Identifiable, Codable {
     let id: Int64          // ブランドID
     let name: String       // ブランド名

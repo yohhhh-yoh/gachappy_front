@@ -8,6 +8,7 @@
 import SwiftUI
 import Foundation
 
+// 商品タイプ
 struct ProductType: Identifiable, Codable {
     let id: Int64          // タイプID
     let name: String       // 商品タイプ名（例：キーホルダー、缶バッチ）

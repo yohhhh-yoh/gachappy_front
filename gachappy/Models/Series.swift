@@ -8,6 +8,7 @@
 import SwiftUI
 import Foundation
 
+// シリーズ
 struct Series: Identifiable, Codable {
     let id: Int64          // シリーズID
     let name: String       // シリーズ名

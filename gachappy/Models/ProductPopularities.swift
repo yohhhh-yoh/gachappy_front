@@ -8,6 +8,7 @@
 import SwiftUI
 import Foundation
 
+// 人気ランキング
 struct ProductPopularitie: Identifiable, Codable {
     let id: Int64          // 商品ID
     let name: String       // 注目度
